@@ -33,7 +33,9 @@ const LINKS = {
   // Project cards ("View project →"). "#" is a placeholder: replace with the real URL.
   project_thesis:     "thesis.html",
   project_timing:     "#",
-  project_irrigation: "#",
+  project_aaai:       "https://aaai.org/conference/aaai/aaai-27/undergraduate-consortium-call-for-participation/",
+  project_cstic:      "thesis.html",
+  cstic_event:        "https://www.semiconchina.org/en/6",
 };
 
 // ---------------------------------------------------------------------
