@@ -35,6 +35,7 @@ const LINKS = {
   project_timing:     "#",
   project_aaai:       "https://aaai.org/conference/aaai/aaai-27/undergraduate-consortium-call-for-participation/",
   project_cstic:      "thesis.html",
+  project_mandarin:   "",   // public URL of Mandarin Journey; the button appears once it is set
   cstic_event:        "https://www.semiconchina.org/en/6",
 };
 
