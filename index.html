@@ -19,6 +19,7 @@
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -51,74 +52,126 @@
       <div class="container">
         <p class="eyebrow">Projects</p>
         <h2>What I have built</h2>
-        <p class="section__lead">My undergraduate thesis, the work that grew out of it, the research I will present at international conferences in 2027, and a personal project.</p>
+        <p class="section__lead">My undergraduate thesis, the research I will present at international conferences in 2027, and a personal project.</p>
 
-        <div class="cards">
-          <article class="card">
-            <span class="status status--progress">Thesis · In progress</span>
-            <h3><a data-link="project_thesis">Conversational FPGA Design-Space Exploration</a></h3>
-            <p>
-              A Transformer surrogate model predicts FPGA resources and latency, and a ReAct LLM agent
-              uses it to search for designs that meet the user's constraints, without running hardware
-              synthesis for every candidate. Research internship at Purdue University.
-            </p>
-            <div class="card__links">
-              <a class="card__link" data-link="project_thesis">View project →</a>
+        <div class="projects">
+          <article class="card project">
+            <div class="project__text">
+              <span class="status status--progress">Thesis · In progress</span>
+              <h3><a data-link="project_thesis">Conversational FPGA Design-Space Exploration</a></h3>
+              <p class="project__meta">Purdue University · Research internship · 2026</p>
+              <p>A Transformer surrogate model predicts FPGA resources and latency, and a ReAct LLM agent uses it to search for designs that meet the user's constraints, without running hardware synthesis for every candidate.</p>
+              <ul class="tags"><li>Python</li><li>PyTorch</li><li>Transformers</li><li>LLM agents</li></ul>
+              <div class="card__links">
+                <a class="card__link" data-link="project_thesis">View project →</a>
+              </div>
+            </div>
+            <div class="shots" data-shots>
+              <ul class="shots__track" aria-label="Thesis poster">
+                <li class="shot shot--paper shot--poster">
+                  <figure>
+                    <a class="shot__frame" href="assets/docs/poster-purdue-surs-2026.pdf" target="_blank" rel="noopener" title="Open the poster (PDF)"><img src="assets/img/poster-purdue.jpg" width="1600" height="1200" alt="Research poster: Conversational FPGA Design Space Exploration, a ReAct-based LLM agent coupled with a Transformer-based surrogate model." loading="lazy"></a>
+                    <figcaption>Poster presented at the Purdue Summer Undergraduate Research Symposium 2026.</figcaption>
+                  </figure>
+                </li>
+              </ul>
             </div>
           </article>
 
-          <article class="card">
-            <span class="status status--progress">In progress</span>
-            <h3><a data-link="project_timing">Predicting HLS Synthesis Time and Failure</a></h3>
-            <p>
-              A resumable Python pipeline that streams the wa-hls4ml archives in parallel and extracts
-              real synthesis times from the logs of <span data-metric="timing_projects">—</span> projects.
-              With that data I measured how much faster the surrogate is than synthesis, and trained a
-              model that predicts how long a synthesis will take and whether it will fail.
-            </p>
-            <div class="card__links">
-              <a class="card__link" data-link="project_timing">View project →</a>
+          <article class="card project">
+            <div class="project__text">
+              <span class="status status--done">Accepted · AAAI-27 Undergraduate Consortium</span>
+              <h3><a data-link="project_aaai" target="_blank" rel="noopener">Small Language Models for Offline Third-Grade Arithmetic Tutoring on Smartphones</a></h3>
+              <p class="project__meta">Montréal, Canada · February 2027</p>
+              <p>A study of which small language models, and what minimum phone hardware, can tutor third-grade arithmetic without internet. It uses a benchmark aligned with Panama's curriculum.</p>
+              <ul class="tags"><li>Small language models</li><li>Quantization</li><li>QLoRA</li><li>On-device AI</li></ul>
+              <div class="card__links">
+                <a class="card__link" data-link="project_aaai" target="_blank" rel="noopener">About the consortium →</a>
+              </div>
+            </div>
+            <div class="shots" data-shots>
+              <ul class="shots__track" aria-label="Images of the AAAI-27 Undergraduate Consortium">
+                <li class="shot shot--paper shot--wide">
+                  <figure>
+                    <a class="shot__frame" href="assets/img/aaai-acceptance.png" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/aaai-acceptance.png" width="2000" height="614" alt="Email from the AAAI-27 Undergraduate Consortium: Congratulations! You have been selected to participate. We look forward to meeting you in Montreal in February!" loading="lazy"></a>
+                    <figcaption>Acceptance email from the AAAI-27 Undergraduate Consortium.</figcaption>
+                  </figure>
+                </li>
+                <li class="shot">
+                  <figure>
+                    <a class="shot__frame" href="assets/img/aaai-presentation.jpg" target="_blank" rel="noopener" title="Open full size"><span class="shot__back" style="background-image:url('assets/img/aaai-presentation.jpg')"></span><img src="assets/img/aaai-presentation.jpg" width="939" height="428" alt="Video call where Carlos Ortiz presents the slide Evaluating Small Language Models and Mobile Hardware for Offline Mathematics Tutoring." loading="lazy"></a>
+                    <figcaption>Presenting the study to my research mentor, Souha Bennani, PhD, December 2026.</figcaption>
+                  </figure>
+                </li>
+                <li class="shot">
+                  <figure>
+                    <a class="shot__frame" href="assets/img/aaai-mentor-meeting.jpg" target="_blank" rel="noopener" title="Open full size"><span class="shot__back" style="background-image:url('assets/img/aaai-mentor-meeting.jpg')"></span><img src="assets/img/aaai-mentor-meeting.jpg" width="1106" height="559" alt="Video call between Carlos Ortiz and research mentor Souha Bennani, both smiling." loading="lazy"></a>
+                    <figcaption>Working session with Souha Bennani, PhD, to prepare the paper.</figcaption>
+                  </figure>
+                </li>
+              </ul>
+              <div class="shots__thumbs" hidden>
+                <button type="button" class="shots__thumb" aria-label="Show image 1 of 3"><img src="assets/img/aaai-acceptance.png" alt="" loading="lazy"></button>
+                <button type="button" class="shots__thumb" aria-label="Show image 2 of 3"><img src="assets/img/aaai-presentation.jpg" alt="" loading="lazy"></button>
+                <button type="button" class="shots__thumb" aria-label="Show image 3 of 3"><img src="assets/img/aaai-mentor-meeting.jpg" alt="" loading="lazy"></button>
+              </div>
             </div>
           </article>
 
-          <article class="card">
-            <span class="status status--done">Accepted · AAAI-27 Undergraduate Consortium</span>
-            <h3><a data-link="project_aaai" target="_blank" rel="noopener">Small Language Models for Offline Third-Grade Arithmetic Tutoring on Smartphones</a></h3>
-            <p>
-              A study of which small language models, and what minimum phone hardware, can tutor
-              third-grade arithmetic without internet. It uses a benchmark aligned with Panama's
-              curriculum. I will present it in Montréal, Canada, in February 2027.
-            </p>
-            <div class="card__links">
-              <a class="card__link" data-link="project_aaai" target="_blank" rel="noopener">About the consortium →</a>
+          <article class="card project">
+            <div class="project__text">
+              <span class="status status--done">Accepted · Oral session · CSTIC 2027</span>
+              <h3><a data-link="project_cstic">Beyond Prediction Accuracy: Evaluating Search Potential and Operating Limits of an LLM-Orchestrated Surrogate for HLS4ML Design-Space Exploration</a></h3>
+              <p class="project__meta">Shanghai, China · March 21–23, 2027</p>
+              <p>The conference paper from my thesis: it tests when an LLM agent really helps to search for FPGA designs, and where its predictions stop being reliable. I will represent my thesis there, alongside SEMICON China.</p>
+              <ul class="tags"><li>FPGA</li><li>HLS4ML</li><li>LLM agents</li><li>Surrogate models</li></ul>
+              <div class="card__links">
+                <a class="card__link" data-link="project_cstic">View thesis →</a>
+                <a class="card__link" data-link="cstic_event" target="_blank" rel="noopener">About the conference →</a>
+              </div>
+            </div>
+            <div class="shots" data-shots>
+              <ul class="shots__track" aria-label="Image of the CSTIC 2027 acceptance">
+                <li class="shot shot--paper">
+                  <figure>
+                    <a class="shot__frame" href="assets/img/cstic-acceptance.png" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/cstic-acceptance.png" width="992" height="568" alt="Email from SEMI for CSTIC 2027, March 21-23, Shanghai: the paper Beyond Prediction Accuracy has been accepted for presentation in the Oral Session." loading="lazy"></a>
+                    <figcaption>Acceptance email from SEMI for the oral session.</figcaption>
+                  </figure>
+                </li>
+              </ul>
             </div>
           </article>
 
-          <article class="card">
-            <span class="status status--done">Accepted · Oral session · CSTIC 2027</span>
-            <h3><a data-link="project_cstic">Beyond Prediction Accuracy: Evaluating Search Potential and Operating Limits of an LLM-Orchestrated Surrogate for HLS4ML Design-Space Exploration</a></h3>
-            <p>
-              The conference paper from my thesis: it tests when an LLM agent really helps to search
-              for FPGA designs, and where its predictions stop being reliable. I will represent my
-              thesis in Shanghai, China, on March 21–23, 2027, alongside SEMICON China.
-            </p>
-            <div class="card__links">
-              <a class="card__link" data-link="project_cstic">View thesis →</a>
-              <a class="card__link" data-link="cstic_event" target="_blank" rel="noopener">About the conference →</a>
+          <article class="card project">
+            <div class="project__text">
+              <span class="status status--progress">Personal project</span>
+              <h3><a data-link="project_mandarin" target="_blank" rel="noopener">Mandarin Journey · HSK 1</a></h3>
+              <p class="project__meta">Web app · Panama → 中国</p>
+              <p>A free, installable web app that teaches HSK 1 Mandarin to Spanish speakers through a journey across Panama. It covers 300 words with short lessons, audio, stroke-by-stroke Hanzi writing and spaced-repetition review, and it works offline.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>Cloudflare Workers</li><li>PWA</li></ul>
+              <div class="card__links">
+                <a class="card__link" data-link="project_mandarin" target="_blank" rel="noopener">Open the app →</a>
+              </div>
             </div>
-          </article>
-
-          <article class="card">
-            <span class="status status--progress">Personal project</span>
-            <h3><a data-link="project_mandarin" target="_blank" rel="noopener">Mandarin Journey · HSK 1</a></h3>
-            <p>
-              A free, installable web app that teaches HSK 1 Mandarin to Spanish speakers through a
-              journey across Panama. It covers 300 words with short lessons, audio, stroke-by-stroke
-              Hanzi writing and spaced-repetition review, and it works offline. Built with React,
-              TypeScript and Cloudflare Workers.
-            </p>
-            <div class="card__links">
-              <a class="card__link" data-link="project_mandarin" target="_blank" rel="noopener">Open the app →</a>
+            <div class="shots" data-shots>
+              <ul class="shots__track" aria-label="Images of Mandarin Journey">
+                <li class="shot">
+                  <figure>
+                    <a class="shot__frame" href="assets/img/mandarin-journey-cover.jpg" target="_blank" rel="noopener" title="Open full size"><span class="shot__back" style="background-image:url('assets/img/mandarin-journey-cover.jpg')"></span><img src="assets/img/mandarin-journey-cover.jpg" width="1400" height="752" alt="Cover slide of the Mandarin Journey proposal: four animal friends sit on a fence and watch a train cross a bay between Panama and China at sunset." loading="lazy"></a>
+                    <figcaption>Collaboration proposal, under review with UTP's language center (CEL), to explore with the Confucius Institute whether the app can be implemented.</figcaption>
+                  </figure>
+                </li>
+                <li class="shot">
+                  <figure>
+                    <a class="shot__frame" href="assets/img/mandarin-journey-meeting.jpg" target="_blank" rel="noopener" title="Open full size"><span class="shot__back" style="background-image:url('assets/img/mandarin-journey-meeting.jpg')"></span><img src="assets/img/mandarin-journey-meeting.jpg" width="1400" height="888" alt="Video call with the closing slide of the Mandarin Journey presentation, which shows the Panama Canal next to the Great Wall of China." loading="lazy"></a>
+                    <figcaption>Online meeting where I presented the app and the proposal, December 2026.</figcaption>
+                  </figure>
+                </li>
+              </ul>
+              <div class="shots__thumbs" hidden>
+                <button type="button" class="shots__thumb" aria-label="Show image 1 of 2"><img src="assets/img/mandarin-journey-cover.jpg" alt="" loading="lazy"></button>
+                <button type="button" class="shots__thumb" aria-label="Show image 2 of 2"><img src="assets/img/mandarin-journey-meeting.jpg" alt="" loading="lazy"></button>
+              </div>
             </div>
           </article>
         </div>
@@ -180,8 +233,65 @@
       </div>
     </section>
 
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section id="certifications" class="section certs">
+      <div class="container">
+        <p class="eyebrow">Certifications</p>
+        <h2>Courses I have completed</h2>
+        <div class="certs__viewer" data-certs role="group" aria-roledescription="carousel" aria-label="Certificates">
+          <ul class="certs__stage">
+            <li class="certs__item">
+              <a class="certs__card" href="assets/img/certs/tda-neural-networks.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/certs/tda-neural-networks.jpg" width="1200" height="928" alt="Certificate: Understanding Neural Networks: Foundations of AI" loading="lazy" draggable="false"></a>
+              <div class="certs__info">
+                <h3>Understanding Neural Networks: Foundations of AI</h3>
+                <p>Tech Diplomacy Academy, Purdue University · 2026</p>
+                <a href="https://courses.techdiplomacyacademy.org/certificates/52948a5ee44847b89713d202de8f288b" target="_blank" rel="noopener">Verify certificate →</a>
+              </div>
+            </li>
+            <li class="certs__item">
+              <a class="certs__card" href="assets/img/certs/tda-semiconductors.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/certs/tda-semiconductors.jpg" width="1200" height="928" alt="Certificate: The Challenge of Scale: Semiconductor Innovation and Manufacturing" loading="lazy" draggable="false"></a>
+              <div class="certs__info">
+                <h3>The Challenge of Scale: Semiconductor Innovation and Manufacturing</h3>
+                <p>Tech Diplomacy Academy, Purdue University · 2026</p>
+                <a href="https://courses.techdiplomacyacademy.org/certificates/1df6d3377a7548b4acc8c6a96ddfe01a" target="_blank" rel="noopener">Verify certificate →</a>
+              </div>
+            </li>
+            <li class="certs__item">
+              <a class="certs__card" href="assets/img/certs/google-ai-essentials.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/certs/google-ai-essentials.jpg" width="1200" height="927" alt="Certificate: Google AI Essentials" loading="lazy" draggable="false"></a>
+              <div class="certs__info">
+                <h3>Google AI Essentials</h3>
+                <p>Google, via Coursera · 5 courses · July 2026</p>
+                <a href="https://coursera.org/verify/specialization/OX664V60JPHQ" target="_blank" rel="noopener">Verify certificate →</a>
+              </div>
+            </li>
+            <li class="certs__item">
+              <a class="certs__card" href="assets/img/certs/cisco-data-science.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/certs/cisco-data-science.jpg" width="1200" height="927" alt="Certificate: Introduction to Data Science" loading="lazy" draggable="false"></a>
+              <div class="certs__info">
+                <h3>Introduction to Data Science</h3>
+                <p>Cisco Networking Academy · October 2026</p>
+                <a href="https://www.credly.com/badges/aab48bce-805f-4291-97d1-b4c27248f885" target="_blank" rel="noopener">Verify certificate →</a>
+              </div>
+            </li>
+            <li class="certs__item">
+              <a class="certs__card" href="assets/img/certs/cisco-linux.jpg" target="_blank" rel="noopener" title="Open full size"><img src="assets/img/certs/cisco-linux.jpg" width="1200" height="927" alt="Certificate: Linux Unhatched" loading="lazy" draggable="false"></a>
+              <div class="certs__info">
+                <h3>Linux Unhatched</h3>
+                <p>Cisco Networking Academy, with NDG · October 2026</p>
+                <a href="https://www.credly.com/badges/717575a5-9fe0-4af2-a050-f7a1b51479e9" target="_blank" rel="noopener">Verify certificate →</a>
+              </div>
+            </li>
+          </ul>
+          <div class="certs__nav" hidden>
+            <button type="button" class="gallery__btn" data-dir="-1" aria-label="Previous certificate">←</button>
+            <span class="certs__count" aria-live="polite"></span>
+            <button type="button" class="gallery__btn" data-dir="1" aria-label="Next certificate">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section contact">
+    <section id="contact" class="section section--alt contact">
       <div class="container">
         <h2>Let's talk</h2>
         <p class="section__lead">I'm looking for entry-level roles and internships as a Python developer working on applied AI, starting in 2027.</p>

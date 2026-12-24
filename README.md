@@ -20,8 +20,7 @@ Todo lo que cambia se edita en `assets/js/content.js`:
 - **`METRICS`**: cada valor tiene `status`. Con `"pending"` aparece con la etiqueta
   *prelim.*; cuando el valor sea definitivo, cámbialo a `"final"`.
 - **`LINKS`**: si un enlace está vacío (`""`), su botón se oculta solo. Faltan:
-  `cv`, `thesis_repo` y `project_mandarin`. El enlace de la card `project_timing`
-  tiene `"#"` como marcador: reemplázalo por la URL real del proyecto.
+  `cv`, `thesis_repo` y `project_mandarin`.
 
 En `github-profile/README.md` hay que revisar a mano el R² y las cifras del proyecto de tiempos,
 porque ese archivo no lee `content.js`.
