@@ -2,14 +2,14 @@
 //  Editable content: update values and links here, not in index.html.
 // =====================================================================
 
-// Thesis metrics.
+// Thesis metrics. R2, parameters and designs: CSTIC 2027 paper (model 07D).
 //   status: "final"   -> shown as is
 //   status: "pending" -> shown with a "prelim." tag (value may still change)
 const METRICS = {
   dataset_designs:        { value: "619,601", status: "final" },
-  surrogate_params:       { value: "2.3M",    status: "final" },
+  surrogate_params:       { value: "1.7M",    status: "final" },
   surrogate_targets:      { value: "6",       status: "final" },
-  surrogate_r2:           { value: "0.96",    status: "pending" },
+  surrogate_r2:           { value: "0.907",   status: "final" },
   agent_grounding:        { value: "100%",    status: "pending" },
   constraint_conv:        { value: "100%",    status: "pending" },
   constraint_dense:       { value: "50%",     status: "pending" },
@@ -91,6 +91,7 @@ document.querySelectorAll("[data-certs]").forEach((viewer) => {
       item.style.setProperty("--a", Math.abs(d));
       item.style.zIndex = total - Math.abs(d);
       item.classList.toggle("is-current", d === 0);
+      item.classList.toggle("is-far", Math.abs(d) > 2);
       item.setAttribute("aria-hidden", String(d !== 0));
       item.querySelector(".certs__card").tabIndex = d === 0 ? 0 : -1;
     });

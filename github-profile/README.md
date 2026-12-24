@@ -5,7 +5,7 @@ Undergraduate research intern at **Purdue University** (2026).
 
 **🔭 Featured: Conversational FPGA Design-Space Exploration** (undergraduate thesis, in progress)
 A Transformer surrogate model (PyTorch) predicts FPGA resources and latency, and a ReAct LLM agent uses it to search for designs that meet the user's constraints, without waiting on hardware synthesis for every candidate.
-Mean R² of 0.96 on unseen designs *(preliminary)* · 619,601 training designs · poster at Purdue SURS 2026.
+Mean R² of 0.907 on held-out test designs (CSTIC 2027 paper) · 619,601 training designs · poster at Purdue SURS 2026.
 → [Case study on my portfolio](https://carlos09or.github.io/Portafolio/)
 
 **🛠 Working on**

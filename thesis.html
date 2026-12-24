@@ -38,7 +38,7 @@
         <div class="metrics">
           <div class="metric">
             <span class="metric__value" data-metric="surrogate_r2">—</span>
-            <span class="metric__label">mean R² across 6 targets on unseen designs</span>
+            <span class="metric__label">mean R² across 6 targets on held-out test designs</span>
           </div>
           <div class="metric">
             <span class="metric__value" data-metric="dataset_designs">—</span>
@@ -81,7 +81,7 @@
             <figcaption>
               <strong>Surrogate model (PyTorch).</strong> Two branches fused with bidirectional
               cross-attention, six regression heads, and a dedicated classifier for designs that use
-              zero DSPs.
+              zero DSPs. Version presented at Purdue.
             </figcaption>
           </figure>
           <figure class="figure">
@@ -98,7 +98,7 @@
           <div class="case__block">
             <h3>Results so far</h3>
             <ul>
-              <li>Mean R² of <span data-metric="surrogate_r2">—</span> on unseen designs, beating published baselines on BRAM, DSP, FF and LUT.</li>
+              <li>Mean R² of <span data-metric="surrogate_r2">—</span> on held-out test designs, as reported in my CSTIC 2027 paper.</li>
               <li>Constraint satisfaction of <span data-metric="constraint_conv">—</span> for Conv1D/Conv2D and <span data-metric="constraint_dense">—</span> for Dense designs.</li>
               <li>Performance still depends on the architecture type, which is what I am working on now.</li>
             </ul>
@@ -107,7 +107,7 @@
             <h3>What I did</h3>
             <ul>
               <li>Data cleaning and the train/validation/test pipeline in Python.</li>
-              <li>Designed and trained the surrogate (AdamW, 60 epochs).</li>
+              <li>Designed and trained the surrogate model.</li>
               <li>Built the agent and its tools, plus a benchmark to evaluate it.</li>
               <li>Presented the work at the Purdue Summer Undergraduate Research Symposium (July 2026).</li>
             </ul>
